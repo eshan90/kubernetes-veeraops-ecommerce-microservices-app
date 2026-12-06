@@ -3,6 +3,6 @@ terraform {
     bucket       = "eshandevncloudtechdevops"
     key          = "terraform.tfstate"
     region       = "us-east-1"
-    use_lockfile = false
+    use_lockfile = true
   }
 }
